@@ -26,8 +26,11 @@
 pip install -r requirements.txt
 python bot.py
 ```
-Через Docker:
+Через Docker Compose (портов не открывает, можно ставить рядом с другими ботами, например remnashop):
 ```bash
-docker build -t support-bot .
-docker run -d --restart=always --env-file .env -v $(pwd)/data:/data support-bot
+docker compose up -d --build
 ```
+Логи: `docker compose logs -f`, обновление: `git pull && docker compose up -d --build`.
+
+> ⚠️ Используйте для бота поддержки **отдельный токен**: при старте бот сбрасывает webhook,
+> и с чужим токеном сломает другого бота.
