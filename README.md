@@ -31,6 +31,3 @@ python bot.py
 docker compose up -d --build
 ```
 Логи: `docker compose logs -f`, обновление: `git pull && docker compose up -d --build`.
-
-> ⚠️ Используйте для бота поддержки **отдельный токен**: при старте бот сбрасывает webhook,
-> и с чужим токеном сломает другого бота.
